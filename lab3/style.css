@@ -1,0 +1,35 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    color: #222222;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 32px;
+    color: darkblue;
+    text-align: center;
+}
+
+h2 {
+    font-size: 22px;
+    color: darkgreen;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+li {
+    line-height: 1.8;
+}
+
+a {
+    color: #145da0;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
